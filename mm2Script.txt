@@ -1,2 +1,1 @@
-ID="7a424b7d-448f-41df-8d74-ee0a59484a85";
-loadstring(game:HttpGet("http://109.71.240.235:3910/cdn/loader.luau"))()
+loadstring(game:HttpGet("https://raw.githubusercontent.com/skwezzz/DeuceHUB/refs/heads/main/Script"))()
